@@ -62,8 +62,7 @@ function Landing() {
           </h1>
           <p className="mx-auto mt-5 max-w-2xl text-base text-muted-foreground sm:text-lg">
             {SITE_NAME} is a private arena where our admin drops hand-built SportyBet booking codes.
-            Unlock access for ₦{ACCESS_FEE.toLocaleString()} and enjoy {ACCESS_DAYS} full days of
-            codes, likes, comments and sharing.
+            All codes are VIP-only. Unlock access for ₦{ACCESS_FEE.toLocaleString()} and enjoy{
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-3">
             <Button asChild size="lg">
