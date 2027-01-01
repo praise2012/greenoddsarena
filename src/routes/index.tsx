@@ -7,16 +7,16 @@ import { ACCESS_DAYS, ACCESS_FEE, SITE_NAME } from "@/lib/site";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "GREEN ODDS ARENA — Daily SportyBet Booking Codes" },
+      { title: "GREEN ODDS ARENA — VIP SportyBet Booking Codes" },
       {
         name: "description",
         content:
-          "Get verified daily SportyBet booking codes from GREEN ODDS ARENA. Unlock 10 days of VIP access for ₦1,500 and join the winning arena.",
+          "Get VIP-only SportyBet booking codes from GREEN ODDS ARENA. Unlock 10 days of access for ₦1,500 and join the winning arena.",
       },
-      { property: "og:title", content: "GREEN ODDS ARENA — Daily SportyBet Booking Codes" },
+      { property: "og:title", content: "GREEN ODDS ARENA — VIP SportyBet Booking Codes" },
       {
         property: "og:description",
-        content: "Verified SportyBet codes posted daily. 10 days of VIP access for ₦1,500.",
+        content: "VIP-only SportyBet codes posted daily. 10 days of access for ₦1,500.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -62,12 +62,13 @@ function Landing() {
           </h1>
           <p className="mx-auto mt-5 max-w-2xl text-base text-muted-foreground sm:text-lg">
             {SITE_NAME} is a private arena where our admin drops hand-built SportyBet booking codes.
-            All codes are VIP-only. Unlock access for ₦{ACCESS_FEE.toLocaleString()} and enjoy{
+            All codes are VIP-only. Unlock access for ₦{ACCESS_FEE.toLocaleString()} and enjoy{" "}
+            {ACCESS_DAYS} full days of codes, likes, comments and sharing.
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-3">
             <Button asChild size="lg">
               <Link to={user ? (hasAccess ? "/codes" : "/unlock") : "/auth"}>
-                {user ? (hasAccess ? "View today's codes" : "Unlock access") : "Create free account"}
+                {user ? (hasAccess ? "View today's codes" : "Unlock access") : "Create account"}
               </Link>
             </Button>
             <Button asChild size="lg" variant="outline">
